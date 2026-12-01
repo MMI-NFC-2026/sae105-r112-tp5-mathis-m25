@@ -1,3 +1,31 @@
 /**
 * Lightbox
 */
+
+img[dadta-full-img] {
+    cursor: pointer;
+}
+
+#lightbox {
+}
+#lightbox[open] {
+    animation: ________ 600ms;
+}
+
+@keyframes ________ {
+    from {
+        transform: scale(0.1);
+    }
+}
+
+dialog#lightbox::backdrop {
+    animation: ________ 3s;
+}
+@keyframes ________ {
+    from {
+        opacity: 0;
+    }
+}
+
+#lightbox img {
+}
